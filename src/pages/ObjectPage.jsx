@@ -98,9 +98,10 @@ export default function ObjectPage() {
         {/* Wide variant (backdrop extended) fills any screen shape; height never exceeds the
             original photo's proportion, so cropping only ever removes backdrop, not the table. */}
         <picture>
-          {/* Portrait screens show the original framing, so they get the regular photo */}
+          {/* Portrait and near-square screens show the original framing, so they get the regular photo
+              (the wide hero's table is large, so a narrow crop of it would cut the table) */}
           <source
-            media="(max-aspect-ratio: 1/1)"
+            media="(max-aspect-ratio: 7/5)"
             type="image/webp"
             sizes="100vw"
             srcSet={[640, 1280, 1920].map(w => `${heroImage.replace('/images/', '/images/responsive/').replace(/\.jpg$/, '')}-${w}.webp ${w}w`).join(', ')}
@@ -108,10 +109,10 @@ export default function ObjectPage() {
           <source
             type="image/webp"
             sizes="170vw"
-            srcSet={(object.heroWidths ?? [1280, 1920, 2880]).map(w => `${heroImage.replace('/images/', '/images/responsive/').replace(/\.jpg$/, '')}-wide-${w}.webp ${w}w`).join(', ')}
+            srcSet={(object.heroWidths ?? [1280, 1920, 2880]).map(w => `${heroImage.replace('/images/', '/images/responsive/').replace(/\.jpg$/, '')}-${object.heroWide ?? 'wide'}-${w}.webp ${w}w`).join(', ')}
           />
           <img
-            src={heroImage.replace(/\.jpg$/, '-wide.jpg')}
+            src={heroImage.replace(/\.jpg$/, `-${object.heroWide ?? 'wide'}.jpg`)}
             alt={`${object.name} — ${activeKey}`}
             style={{
               width: '100%',
