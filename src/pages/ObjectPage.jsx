@@ -300,7 +300,7 @@ export default function ObjectPage() {
                 >
                   <ResponsiveImage
                     src={src}
-                    widths={[640, 1280, 1920]}
+                    widths={object.details.widths ?? [640, 1280, 1920]}
                     sizes="(max-width: 700px) 100vw, 50vw"
                     alt={`${object.name} detail, ${view.label.toLowerCase()} — ${color?.name}, ${activeBase}`}
                     style={{ width: '100%', aspectRatio: '1 / 1', objectFit: 'cover', display: 'block' }}

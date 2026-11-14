@@ -57,7 +57,9 @@ const objects = [
         { key: 'frontal', label: 'Frontal' },
         { key: 'angle', label: 'Angled' },
       ],
-      src: (color, base, view) => `/images/miim-i-${color}-${base}-detail-${view}.jpg`,
+      // -v4 = 4K close-ups in the new materiality (Nov 2026); older close-ups kept in public/images
+      src: (color, base, view) => `/images/miim-i-${color}-${base}-detail-${view}-v4.jpg`,
+      widths: [640, 1280, 1920, 2880, 4096],
     },
   },
   {
@@ -114,7 +116,8 @@ const objects = [
         { key: 'frontal', label: 'Frontal' },
         { key: 'angle', label: 'Angled' },
       ],
-      src: (color, base, view) => `/images/miim-ii-${color}-${base}-detail-${view}${base === 'brass' ? '-b3' : view === 'angle' ? '-v2' : ''}.jpg`,
+      src: (color, base, view) => `/images/miim-ii-${color}-${base}-detail-${view}-v4.jpg`,
+      widths: [640, 1280, 1920, 2880, 4096],
     },
   },
 ]
