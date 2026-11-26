@@ -44,8 +44,8 @@ const objects = [
       { key: 'aluminium', label: 'Aluminium' },
       { key: 'brass', label: 'Brushed Brass' },
     ],
-    // wide hero: one continuous 4K photo with the table larger; '-wide-v6' = Jochem's fixes + clean top edges (26 Nov 2026). Older heroes kept
-    heroWide: 'wide-v6',
+    // wide hero: one continuous 4K photo with the table larger; '-wide-v7' = Jochem's fixes + clean geometric top edge (26 Nov 2026). Older heroes kept
+    heroWide: 'wide-v7',
     heroWidths: [1280, 1920, 2880, 3840, 4800, 6336],
     thumbnail: '/images/miim-i-yellow-aluminium-v2.jpg',
     inSitu: {
@@ -105,8 +105,8 @@ const objects = [
       cobalt_brass: '/images/miim-ii-cobalt-brass-v2.jpg',
       plum_brass: '/images/miim-ii-plum-brass-v2.jpg',
     },
-    // wide hero: one continuous 4K photo with the table larger; '-wide-v6' = Jochem's fixes + clean top edges (26 Nov 2026). Older heroes kept
-    heroWide: 'wide-v6',
+    // wide hero: one continuous 4K photo with the table larger; '-wide-v7' = Jochem's fixes + clean geometric top edge (26 Nov 2026). Older heroes kept
+    heroWide: 'wide-v7',
     heroWidths: [1280, 1920, 2880, 3840, 4800, 6336],
     thumbnail: '/images/miim-ii-stone-aluminium-v3.jpg',
     inSitu: {
