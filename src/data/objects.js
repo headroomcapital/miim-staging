@@ -30,24 +30,24 @@ const objects = [
       { name: 'Plum', hex: '#502D38', key: 'plum', ral: '4007' },
     ],
     images: {
-      hero: '/images/miim-i-cobalt-aluminium-v2.jpg',
-      yellow: '/images/miim-i-yellow-aluminium-v2.jpg',
-      stone: '/images/miim-i-stone-aluminium-v2.jpg',
-      cobalt: '/images/miim-i-cobalt-aluminium-v2.jpg',
-      plum: '/images/miim-i-plum-aluminium-v2.jpg',
-      yellow_brass: '/images/miim-i-yellow-brass-v2.jpg',
-      stone_brass: '/images/miim-i-stone-brass-v2.jpg',
-      cobalt_brass: '/images/miim-i-cobalt-brass-v2.jpg',
-      plum_brass: '/images/miim-i-plum-brass-v2.jpg',
+      hero: '/images/miim-i-cobalt-aluminium-v3.jpg',
+      yellow: '/images/miim-i-yellow-aluminium-v3.jpg',
+      stone: '/images/miim-i-stone-aluminium-v3.jpg',
+      cobalt: '/images/miim-i-cobalt-aluminium-v3.jpg',
+      plum: '/images/miim-i-plum-aluminium-v3.jpg',
+      yellow_brass: '/images/miim-i-yellow-brass-v3.jpg',
+      stone_brass: '/images/miim-i-stone-brass-v3.jpg',
+      cobalt_brass: '/images/miim-i-cobalt-brass-v3.jpg',
+      plum_brass: '/images/miim-i-plum-brass-v3.jpg',
     },
     bases: [
       { key: 'aluminium', label: 'Aluminium' },
       { key: 'brass', label: 'Brushed Brass' },
     ],
-    // wide hero: one continuous 4K photo with the table larger; '-wide-v7' = Jochem's fixes + clean geometric top edge (26 Nov 2026). Older heroes kept
-    heroWide: 'wide-v7',
+    // Dec 2026: Jochem's Blender renders (colour images -v3, wide hero -v3-wide-v8, close-ups -v5). Older images kept
+    heroWide: 'wide-v8',
     heroWidths: [1280, 1920, 2880, 3840, 4800, 6336],
-    thumbnail: '/images/miim-i-yellow-aluminium-v2.jpg',
+    thumbnail: '/images/miim-i-yellow-aluminium-v3.jpg',
     inSitu: {
       src: '/images/miim-i-plum-brass-insitu-terracotta-cool.jpg',
       alt: 'MIIM-I in plum with brass base in a whitewashed room with terracotta floor',
@@ -60,8 +60,8 @@ const objects = [
         { key: 'angle', label: 'Angled' },
       ],
       // -v4 = 4K close-ups in the new materiality (Nov 2026); older close-ups kept in public/images
-      src: (color, base, view) => `/images/miim-i-${color}-${base}-detail-${view}-v4.jpg`,
-      widths: [640, 1280, 1920, 2880, 4096],
+      src: (color, base, view) => `/images/miim-i-${color}-${base}-detail-${view}-v5.jpg`,
+      widths: [640, 1280, 1920, 2880, 3840],
     },
   },
   {
