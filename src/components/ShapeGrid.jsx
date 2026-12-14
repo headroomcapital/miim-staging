@@ -44,7 +44,7 @@ const SHAPES = [
 
 const SHAPE_COUNT = SHAPES.length
 const SHAPE = 160
-const GAP   = 72
+export const GAP = 72
 export const CELL = SHAPE + GAP
 
 function seededRandom(x, y) {

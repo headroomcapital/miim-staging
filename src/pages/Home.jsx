@@ -2,7 +2,7 @@ import { motion, useScroll, useTransform, AnimatePresence } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { useRef, useState, useEffect } from 'react'
 import ObjectCard from '../components/ObjectCard'
-import ShapeGrid from '../components/ShapeGrid'
+import ShapeGrid, { CELL, GAP } from '../components/ShapeGrid'
 import ResponsiveImage from '../components/ResponsiveImage'
 import InSituStrip from '../components/InSituStrip'
 import objects from '../data/objects'
@@ -43,7 +43,7 @@ export default function Home() {
       <section
         ref={heroRef}
         style={{
-          minHeight: '95vh',
+          minHeight: `max(95vh, ${3 * CELL + GAP}px)`, // three rows plus at least one gap of plain grey above and below
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
@@ -55,8 +55,8 @@ export default function Home() {
           isolation: 'isolate',
         }}
       >
-        {/* Shape wallpaper — edge-to-edge, no gaps */}
-        <ShapeGrid color="#C5C2BC" />
+        {/* Three whole rows of shapes, centred; plain grey above and below */}
+        <ShapeGrid color="#C5C2BC" rows={3} />
 
         <motion.div style={{ scale, opacity, y, width: '100%', position: 'relative', zIndex: 1, pointerEvents: 'none' }}>
           <h1 style={markStyle} aria-label="MIIM — Spatial Harmony, furniture studio">MIIM</h1>
