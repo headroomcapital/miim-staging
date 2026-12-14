@@ -7,10 +7,6 @@ const RESPONSIVE_IMAGES = {
     widths: [640, 1280, 1920, 2880],
     base: '/images/responsive/miim-i-plum-brass-insitu-paris-v5',
   },
-  '/images/miim-i-series-group.jpg': {
-    widths: [640, 1280, 1920],
-    base: '/images/responsive/miim-i-series-group',
-  },
 }
 
 // Images with generated variants in /images/responsive/ can opt in by passing `widths`

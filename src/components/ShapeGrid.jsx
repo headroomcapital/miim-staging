@@ -45,7 +45,7 @@ const SHAPES = [
 const SHAPE_COUNT = SHAPES.length
 const SHAPE = 160
 const GAP   = 72
-const CELL  = SHAPE + GAP
+export const CELL = SHAPE + GAP
 
 function seededRandom(x, y) {
   const n = Math.sin(x * 127.1 + y * 311.7) * 43758.5453

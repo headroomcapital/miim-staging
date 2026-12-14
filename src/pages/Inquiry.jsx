@@ -1,7 +1,7 @@
 import { useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { useState } from 'react'
-import ResponsiveImage from '../components/ResponsiveImage'
+import ShapeGrid, { CELL } from '../components/ShapeGrid'
 
 const fade = { initial: { opacity: 0 }, animate: { opacity: 1 }, exit: { opacity: 0 } }
 
@@ -179,19 +179,16 @@ export default function Inquiry() {
         </div>
       </section>
 
-      {/* ── Full-width image ───────────────────────────── */}
+      {/* ── Motif band: same shapes and greys as the home hero, three whole rows high ── */}
       <motion.section
-        style={{ borderTop: 'var(--rule)' }}
+        aria-hidden="true"
+        style={{ position: 'relative', height: 3 * CELL, overflow: 'hidden', backgroundColor: '#A3A09A' }}
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.7 }}
       >
-        <ResponsiveImage
-          src="/images/miim-i-series-group.jpg"
-          alt="Four MIIM-I tables in Stone, Plum, Cobalt and Signal Yellow on aluminium and brass bases"
-          style={{ width: '100%', height: 'auto', display: 'block' }}
-        />
+        <ShapeGrid color="#C5C2BC" />
       </motion.section>
 
     </motion.div>
