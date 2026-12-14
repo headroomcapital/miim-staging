@@ -1,11 +1,11 @@
 const RESPONSIVE_IMAGES = {
-  '/images/miim-i-cobalt-brass-library-v2.jpg': {
+  '/images/miim-i-cobalt-brass-library-v5.jpg': {
     widths: [640, 1280, 1920, 2880],
-    base: '/images/responsive/miim-i-cobalt-brass-library-v2',
+    base: '/images/responsive/miim-i-cobalt-brass-library-v5',
   },
-  '/images/miim-i-plum-brass-insitu-paris-v2.jpg': {
+  '/images/miim-i-plum-brass-insitu-paris-v5.jpg': {
     widths: [640, 1280, 1920, 2880],
-    base: '/images/responsive/miim-i-plum-brass-insitu-paris-v2',
+    base: '/images/responsive/miim-i-plum-brass-insitu-paris-v5',
   },
   '/images/miim-i-series-group.jpg': {
     widths: [640, 1280, 1920],

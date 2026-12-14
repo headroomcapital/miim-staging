@@ -86,7 +86,7 @@ export default function Studio() {
           style={{ margin: 0, alignSelf: 'end' }}
         >
           <ResponsiveImage
-            src="/images/miim-i-cobalt-brass-library-v2.jpg"
+            src="/images/miim-i-cobalt-brass-library-v5.jpg"
             sizes="(max-width: 900px) 100vw, 45vw"
             alt="MIIM-I in cobalt with brass base in a library with a glass-block wall"
             style={{ width: '100%', aspectRatio: '1 / 1', objectFit: 'cover', display: 'block' }}

@@ -1,0 +1,1 @@
+printf '%s\n' "$@" | xargs -P 4 -n 1 python3 -W ignore tex.py && /Applications/Blender.app/Contents/MacOS/Blender -b --python rtex.py -- $@ 2>&1 | grep -i "error" ; printf '%s\n' "$@" | xargs -P 4 -n 1 python3 -W ignore comp.py
