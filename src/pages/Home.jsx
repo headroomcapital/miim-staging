@@ -61,33 +61,6 @@ export default function Home() {
         <motion.div style={{ scale, opacity, y, width: '100%', position: 'relative', zIndex: 1, pointerEvents: 'none' }}>
           <h1 style={markStyle} aria-label="MIIM — Spatial Harmony, furniture studio">MIIM</h1>
         </motion.div>
-
-        {/* Meta labels */}
-        <div style={{
-          position: 'absolute',
-          bottom: 40,
-          left: 0, right: 0,
-          display: 'flex',
-          justifyContent: 'space-between',
-          padding: '0 var(--gutter)',
-        }}>
-          <motion.span
-            className="label"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.4, delay: 0.4 }}
-          >
-            Amsterdam · 2026 · I-Series
-          </motion.span>
-          <motion.span
-            className="label mono"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.4, delay: 0.5 }}
-          >
-            001–002
-          </motion.span>
-        </div>
       </section>
 
       {/* ── Object Archive ─────────────────────────────── */}
