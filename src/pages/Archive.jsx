@@ -98,12 +98,16 @@ export default function Archive() {
       >
         <div style={{ overflow: 'hidden' }}>
           <ResponsiveImage
-            src="/images/miim-i-plum-brass-insitu-paris-v5.jpg"
+            src="/images/miim-i-plum-brass-insitu-paris-v6.jpg"
             widths={[640, 1280, 1920, 2880]}
             alt="MIIM-I in plum with brass base in a Parisian apartment with Cesca chairs and an Arco lamp"
             style={{ width: '100%', display: 'block' }}
             loading="lazy"
           />
+        </div>
+        <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '4px 24px', padding: '14px var(--gutter)', borderTop: 'var(--rule)' }}>
+          <span className="label">In situ — MIIM-I · Plum · Brushed Brass</span>
+          <span className="label" style={{ opacity: 0.6 }}>Chairs: Marcel Breuer, Cesca · Lamp: Achille Castiglioni, Arco</span>
         </div>
       </motion.section>
 

@@ -3,9 +3,9 @@ const RESPONSIVE_IMAGES = {
     widths: [640, 1280, 1920, 2880],
     base: '/images/responsive/miim-i-cobalt-brass-library-v5',
   },
-  '/images/miim-i-plum-brass-insitu-paris-v5.jpg': {
+  '/images/miim-i-plum-brass-insitu-paris-v6.jpg': {
     widths: [640, 1280, 1920, 2880],
-    base: '/images/responsive/miim-i-plum-brass-insitu-paris-v5',
+    base: '/images/responsive/miim-i-plum-brass-insitu-paris-v6',
   },
 }
 

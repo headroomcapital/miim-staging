@@ -110,7 +110,7 @@ const objects = [
     heroWidths: [1280, 1920, 2880, 3840, 4800, 5259],
     thumbnail: '/images/miim-ii-stone-aluminium-v4.jpg',
     inSitu: {
-      src: '/images/miim-ii-plum-brass-insitu-kitchen-v5.jpg',
+      src: '/images/miim-ii-plum-brass-insitu-kitchen-v6.jpg',
       alt: 'MIIM-II in plum with brass base in a kitchen corner with terracotta floor',
       caption: 'MIIM-II · Plum · Brushed Brass',
       credit: 'Chairs: Michael Thonet, No. 14 · Lamp: George Nelson, Bubble',

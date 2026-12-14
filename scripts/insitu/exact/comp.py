@@ -23,6 +23,9 @@ def comp(k):
         ya=int(ft-75*S); x0=int(xl-40*S); x1=int((xr if xr else xl+380*S)+40*S); w=old[ya:,x0:x1]
         for s in range(0,int(34*S),int(8*S)): hole[ya+s:,x0:x1]|=grow(w,int(9*S))[:w.shape[0]-s]
     ok=~grow(old,int(30*S)); ab=[np.polyfit(pl[ok][::97,i],ph[ok][::97,i],1) for i in range(3)]; pl=np.clip(np.stack([pl[...,i]*ab[i][0]+ab[i][1] for i in range(3)],-1),0,1)   # per channel: a full colour matrix amplified noise
+    from align import register     # put the plate exactly on the photo around the table (paris was 10 px off)
+    mm=P[k][1]; pad=int(160*S); bx=(slice(max(0,int(mm['T']-pad)),min(Hh,int(mm['c'][0][2]+pad))),slice(max(0,int(mm['L']-pad)),min(W,int(mm['R']+pad))))
+    if k=='paris': w_,_,_=register(ph[bx],pl[bx],(~grow(old,int(14*S))&(fr<.02))[bx],S); pl=pl.copy(); pl[bx]=w_     # only paris: elsewhere the plate is within 1-2 px and warping pulled hidden chair parts into view
     near=~hole&(fr<.02); lg=np.clip(np.log(np.stack([blur(ph[...,i]*near,3*S)+.004 for i in range(3)],-1)/np.stack([blur(pl[...,i]*near,3*S)+.004 for i in range(3)],-1)),-2,.9)   # light and shadow as a gain, so plate texture darkens along
     D=membrane(lg,near); sm=np.stack([blur(D[...,i]+3,5*S)-3 for i in range(3)],-1); fill=np.clip(pl*np.exp(sm),0,1)
     a=blur(hole.astype(np.float32),2.5*S)[...,None]; bg=ph*(1-a)+fill*a

@@ -95,6 +95,7 @@ def build(k):
     ys_,xs_=np.where(slab); b_=(slice(max(0,ys_.min()-70),ys_.max()+70),slice(max(0,xs_.min()-70),xs_.max()+70)); mem=lambda mm:(lambda o:(o.__setitem__(b_,membrane(img[b_],mm[b_])),o)[1])(img.copy())
     T=mem(er(up,int((18 if k=='canal' else 9)*S))&~bad); side=slab&~grow(up,int(5*S)); sd=er(slab,int(6*S))&side&~bad;
     hl(k,img,pj,ol,od,fr,S); Sd=mem(sd)
+    if k=='kitchen': T=np.clip(T,0,1)**2.2; y_=T.mean(2,keepdims=True); T=np.clip(y_+(T-y_)*1.0,0,1)*.7; T=T**(1/2.2)     # plum top read too light next to the product shots (Jochem, Dec 2026)
     # columns: valid metal only, filled vertically
     Cs=img.copy()
     for ci,c in enumerate(colm):

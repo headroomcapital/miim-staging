@@ -8,7 +8,7 @@ export default function ObjectCard({ object, index = 0, border = true }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-60px' }}
       transition={{ duration: 0.4, delay: index * 0.07 }}
-      style={{ borderLeft: border ? 'var(--rule)' : 'none' }}
+      style={{ boxShadow: border ? '-1px 0 0 var(--border)' : 'none' }}   // a shadow, not a border: a border takes 1px off this card's image only
     >
       <Link
         to={`/archive/${object.id}`}
