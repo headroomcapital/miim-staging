@@ -107,7 +107,8 @@ function ShapeCell({ initialShape, fill }) {
 }
 
 /* ── Grid ──────────────────────────────────────────────── */
-export default function ShapeGrid({ color = '#002AE5', opacity = 1 }) {
+// `rows` fixes the number of rows (for bands of rows * CELL high); without it the grid fills the container
+export default function ShapeGrid({ color = '#002AE5', opacity = 1, rows }) {
   const containerRef = useRef(null)
   const [grid, setGrid] = useState({ cols: 0, rows: 0 })
 
@@ -115,9 +116,9 @@ export default function ShapeGrid({ color = '#002AE5', opacity = 1 }) {
     if (!containerRef.current) return
     const { offsetWidth: w, offsetHeight: h } = containerRef.current
     let c = Math.ceil(w / CELL); if (c % 2 === 0) c++
-    let r = Math.ceil(h / CELL); if (r % 2 === 0) r++
+    let r = rows ?? Math.ceil(h / CELL); if (!rows && r % 2 === 0) r++
     setGrid(prev => (prev.cols === c && prev.rows === r) ? prev : { cols: c, rows: r })
-  }, [])
+  }, [rows])
 
   useEffect(() => {
     measure()

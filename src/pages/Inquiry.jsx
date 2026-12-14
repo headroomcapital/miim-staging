@@ -179,16 +179,16 @@ export default function Inquiry() {
         </div>
       </section>
 
-      {/* ── Motif band: same shapes and greys as the home hero, three whole rows high ── */}
+      {/* ── Motif band: same shapes and greys as the home hero, two whole rows high ── */}
       <motion.section
         aria-hidden="true"
-        style={{ position: 'relative', height: 3 * CELL, overflow: 'hidden', backgroundColor: '#A3A09A' }}
+        style={{ position: 'relative', height: 2 * CELL, overflow: 'hidden', backgroundColor: '#A3A09A' }}
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.7 }}
       >
-        <ShapeGrid color="#C5C2BC" />
+        <ShapeGrid color="#C5C2BC" rows={2} />
       </motion.section>
 
     </motion.div>
