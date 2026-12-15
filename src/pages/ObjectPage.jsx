@@ -81,7 +81,6 @@ export default function ObjectPage() {
           <div style={{ display: 'flex', gap: 20, alignItems: 'baseline' }}>
             <h1 className="label" style={{ color: 'var(--black)' }}>{object.name}</h1>
             <span className="label mono">{code}</span>
-            <span className="label">{object.series}</span>
             <span className="label">{object.year}</span>
           </div>
           <Link to="/archive" className="label" style={{ color: 'var(--grey)', transition: 'color 0.2s' }}
