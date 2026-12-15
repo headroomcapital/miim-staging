@@ -23,8 +23,8 @@ const inputStyle = {
 export default function Inquiry() {
   const location = useLocation()
   const objectName = location.state?.object || null
-  const { color, ral, base } = location.state ?? {}
-  const version = objectName && color ? `${color}${ral ? ` (RAL ${ral})` : ''}${base ? ` · ${base}` : ''}` : null
+  const { code, color, ral, base } = location.state ?? {}
+  const version = objectName && color ? `${code ? `${code} · ` : ''}${color}${ral ? ` (RAL ${ral})` : ''}${base ? ` · ${base}` : ''}` : null
   const subject = objectName ? `Inquiry: ${objectName}${version ? ` — ${version}` : ''}` : null
   const [submitted, setSubmitted] = useState(false)
 

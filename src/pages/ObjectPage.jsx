@@ -54,7 +54,12 @@ export default function ObjectPage() {
   const heroImage = object.images[imageKey] ?? object.images[activeKey] ?? object.images.hero
   const activeColorObj = object.colors.find(c => c.key === activeKey)
   // Carried into the inquiry so the studio sees exactly which version was selected
-  const inquiryState = { object: object.name, color: activeColorObj?.name, ral: activeColorObj?.ral, base: baseLabel }
+  // Version code, e.g. AY = aluminium + signal yellow, BP = brass + plum
+  const baseCode = b => bases.find(x => x.key === b)?.code ?? b[0].toUpperCase()
+  const code = `${baseCode(activeBase)}${activeColorObj?.code ?? ''}`
+  const otherBase = bases.find(b => b.key !== activeBase)?.key
+  const inSitu = object.inSituByCode?.[code] ?? object.inSituByCode?.[`${baseCode(otherBase)}${activeColorObj?.code}`] ?? object.inSitu
+  const inquiryState = { object: object.name, code, color: activeColorObj?.name, ral: activeColorObj?.ral, base: baseLabel }
 
   return (
     <motion.div {...fade} transition={{ duration: 0.3 }}>
@@ -75,7 +80,7 @@ export default function ObjectPage() {
         }}>
           <div style={{ display: 'flex', gap: 20, alignItems: 'baseline' }}>
             <h1 className="label" style={{ color: 'var(--black)' }}>{object.name}</h1>
-            <span className="label mono">No. {object.number}</span>
+            <span className="label mono">{code}</span>
             <span className="label">{object.series}</span>
             <span className="label">{object.year}</span>
           </div>
@@ -256,6 +261,7 @@ export default function ObjectPage() {
             {/* Specifications */}
             <span className="label" style={{ display: 'block', marginBottom: 4 }}>Specifications</span>
             <SpecRow label="Series" value={object.series} />
+            <SpecRow label="Version" value={`${object.name} · ${code} · ${object.year}`} />
             <SpecRow label="Year" value={object.year} />
             <SpecRow label="Dimensions (L × W × H)" value={object.dimensions} />
             {object.weight && <SpecRow label="Weight" value={object.weight} />}
@@ -328,7 +334,7 @@ export default function ObjectPage() {
       )}
 
       {/* ── In situ ───────────────────────────────────── */}
-      {object.inSitu && (
+      {inSitu && (
         <motion.section
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -343,14 +349,15 @@ export default function ObjectPage() {
             flexDirection: 'column',
             gap: 6,
           }}>
-            <span className="label">In situ — {object.inSitu.caption}</span>
-            <span className="label" style={{ opacity: 0.6 }}>{object.inSitu.credit}</span>
+            <span className="label">In situ — {inSitu.caption}</span>
+            <span className="label" style={{ opacity: 0.6 }}>{inSitu.credit}</span>
           </div>
           <ResponsiveImage
-            src={object.inSitu.src}
+            key={inSitu.src}
+            src={inSitu.src}
             widths={[640, 1280, 1920, 2880]}
             sizes="(max-width: 900px) 100vw, 50vw"
-            alt={object.inSitu.alt}
+            alt={inSitu.alt}
             style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', display: 'block' }}
             loading="lazy"
           />
