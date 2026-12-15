@@ -43,7 +43,9 @@ export default function Home() {
       <section
         ref={heroRef}
         style={{
-          minHeight: `max(95vh, ${3 * CELL + GAP}px)`, // three rows plus at least one gap of plain grey above and below
+          // three rows (3 × CELL − GAP) with plain grey above and below: at least one gap, at most one shape height,
+          // so a tall window no longer fills with empty grey
+          height: `clamp(${3 * CELL + GAP}px, 95vh, ${3 * CELL - GAP + 2 * (CELL - GAP)}px)`,
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
