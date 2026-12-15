@@ -3,7 +3,7 @@ const objects = [
     id: 'miim-i',
     number: '001',
     name: 'MIIM-I',
-    series: 'I-Series',
+    series: 'MIIM-I series',
     year: 2027,
     dimensions: '2100 × 1000 × 760 mm',
     dimensionDetails: [
@@ -20,9 +20,9 @@ const objects = [
     baseMaterials: 'Brushed Aluminium · Brushed Brass',
     status: 'In production',
     edition: 'Open',
-    note: 'The first object in the I-Series.\nIt establishes the structural relationship that defines the collection.',
+    note: 'The first object.\nIt establishes the structural relationship that defines the collection.',
     description: 'MIIM-I introduces the spatial grammar of the series: a horizontal surface resting on two vertical columns. The proportions were determined through a balance of calculation and intuition, reflecting the studio\'s approach to irrational minimalism.',
-    seriesNote: 'The I-Series is defined by a simple structural relationship: a horizontal surface resting on vertical columns. Dimensions, materials and colour expressions vary across iterations, while the structural logic remains constant. Through these variations, the series explores how proportion shapes spatial presence.',
+    seriesNote: 'Each series is defined by a simple structural relationship: a horizontal surface resting on vertical columns. Dimensions, materials and colour expressions vary across its versions, while the structural logic remains constant. Through these variations, the series explores how proportion shapes spatial presence.',
     colors: [
       { name: 'Signal Yellow', hex: '#DFE145', key: 'yellow', code: 'Y', ral: '1016' },
       { name: 'Stone', hex: '#DAD1C3', key: 'stone', code: 'S', ral: '1015' },
@@ -77,7 +77,7 @@ const objects = [
     id: 'miim-ii',
     number: '002',
     name: 'MIIM-II',
-    series: 'I-Series',
+    series: 'MIIM-II series',
     year: 2027,
     dimensions: '1000 × 1000 × 760 mm',
     dimensionDetails: [
@@ -90,9 +90,9 @@ const objects = [
     baseMaterials: 'Brushed Aluminium · Brushed Brass',
     status: 'In production',
     edition: 'Open',
-    note: 'The second object in the I-Series.\nThe structural relationship reduced to a single column.',
+    note: 'The second object.\nThe structural relationship reduced to a single column.',
     description: 'MIIM-II carries the grammar of the series to its most concentrated form: a square surface resting on one vertical column. With the second support removed, the surface appears to hover, held in place by proportion alone.',
-    seriesNote: 'The I-Series is defined by a simple structural relationship: a horizontal surface resting on vertical columns. Dimensions, materials and colour expressions vary across iterations, while the structural logic remains constant. Through these variations, the series explores how proportion shapes spatial presence.',
+    seriesNote: 'Each series is defined by a simple structural relationship: a horizontal surface resting on vertical columns. Dimensions, materials and colour expressions vary across its versions, while the structural logic remains constant. Through these variations, the series explores how proportion shapes spatial presence.',
     colors: [
       { name: 'Signal Yellow', hex: '#DFE145', key: 'yellow', code: 'Y', ral: '1016' },
       { name: 'Stone', hex: '#DAD1C3', key: 'stone', code: 'S', ral: '1015' },

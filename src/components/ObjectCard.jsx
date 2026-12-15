@@ -41,7 +41,7 @@ export default function ObjectCard({ object, index = 0, border = true }) {
             marginBottom: 6,
           }}>
             <span className="label mono">{(object.bases ?? []).length * object.colors.length} versions</span>
-            <span className="label">{object.series} · {object.year}</span>
+            <span className="label">{object.year}</span>
           </div>
           <div style={{
             display: 'flex',

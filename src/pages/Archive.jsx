@@ -26,7 +26,7 @@ export default function Archive() {
           transition={{ duration: 0.4 }}
           style={{ display: 'block', marginBottom: 20 }}
         >
-          Archive / I-Series / {objects.length} Objects
+          Archive / {objects.length} Objects
         </motion.span>
         <motion.h1
           initial={{ opacity: 0, y: 16 }}
@@ -82,7 +82,7 @@ export default function Archive() {
           gridTemplateColumns: 'var(--cols-label)',
           gap: 'clamp(40px, 6vw, 100px)',
         }}>
-          <span className="label" style={{ paddingTop: 3 }}>I-Series Note</span>
+          <span className="label" style={{ paddingTop: 3 }}>Series Note</span>
           <p style={{ fontSize: 'clamp(14px, 1.4vw, 16px)', lineHeight: 1.7, color: 'var(--grey)', maxWidth: 520 }}>
             {objects[0].seriesNote}
           </p>

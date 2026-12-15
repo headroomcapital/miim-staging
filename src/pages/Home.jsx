@@ -74,7 +74,7 @@ export default function Home() {
           padding: '20px var(--gutter)',
           borderBottom: 'var(--rule)',
         }}>
-          <span className="label">Object Archive / I-Series / {objects.length} Objects · {versions} Versions</span>
+          <span className="label">Object Archive / {objects.length} Objects · {versions} Versions</span>
           <Link to="/archive" className="label" style={{ color: 'var(--black)', transition: 'opacity 0.2s' }}
             onMouseEnter={e => e.target.style.opacity = 0.5}
             onMouseLeave={e => e.target.style.opacity = 1}
@@ -181,7 +181,7 @@ export default function Home() {
           >
             <span className="label" style={{ display: 'block', marginBottom: 12 }}>Series</span>
             <p style={{ fontSize: 'clamp(20px, 2.5vw, 28px)', lineHeight: 1.2 }}>
-              I-Series
+              MIIM-I · MIIM-II
             </p>
           </motion.div>
           <motion.div
@@ -196,7 +196,7 @@ export default function Home() {
               color: 'var(--grey)',
               maxWidth: 540,
             }}>
-              The I-Series studies a single spatial proposition:<br />
+              Both series study a single spatial proposition:<br />
               a horizontal surface resting on vertical columns.<br /><br />
               The principle remains constant.<br />
               The surface changes in scale, proportion and colour;<br />
