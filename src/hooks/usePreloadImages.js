@@ -1,9 +1,9 @@
 import { useEffect } from 'react'
 
 const RESPONSIVE_IMAGES = {
-  '/images/miim-i-cobalt-brass-library-v5.jpg': {
+  '/images/miim-i-cobalt-brass-library-v7.jpg': {
     widths: [640, 1280, 1920, 2880],
-    base: '/images/responsive/miim-i-cobalt-brass-library-v5',
+    base: '/images/responsive/miim-i-cobalt-brass-library-v7',
   },
   '/images/miim-i-plum-brass-insitu-paris-v6.jpg': {
     widths: [640, 1280, 1920, 2880],
@@ -13,7 +13,7 @@ const RESPONSIVE_IMAGES = {
 
 // Map routes to images that should be preloaded
 const ROUTE_IMAGES = {
-  '/studio': ['/images/miim-i-cobalt-brass-library-v5.jpg'],
+  '/studio': ['/images/miim-i-cobalt-brass-library-v7.jpg'],
   '/archive': ['/images/miim-i-plum-brass-insitu-paris-v6.jpg'],
 }
 

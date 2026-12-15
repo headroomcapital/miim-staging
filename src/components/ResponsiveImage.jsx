@@ -1,7 +1,7 @@
 const RESPONSIVE_IMAGES = {
-  '/images/miim-i-cobalt-brass-library-v5.jpg': {
+  '/images/miim-i-cobalt-brass-library-v7.jpg': {
     widths: [640, 1280, 1920, 2880],
-    base: '/images/responsive/miim-i-cobalt-brass-library-v5',
+    base: '/images/responsive/miim-i-cobalt-brass-library-v7',
   },
   '/images/miim-i-plum-brass-insitu-paris-v6.jpg': {
     widths: [640, 1280, 1920, 2880],
