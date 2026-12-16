@@ -357,7 +357,7 @@ export default function ObjectPage() {
             widths={[640, 1280, 1920, 2880]}
             sizes="(max-width: 900px) 100vw, 50vw"
             alt={inSitu.alt}
-            style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', display: 'block' }}
+            style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', objectPosition: inSitu.position ?? '50% 50%', display: 'block' }}
             loading="lazy"
           />
         </motion.section>

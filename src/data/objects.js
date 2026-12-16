@@ -52,7 +52,7 @@ const objects = [
     // to the same colour on the other base, then to inSitu. All 8 made (v7 = reprompted, Dec 2026)
     inSituByCode: {
       AY: { src: '/images/miim-i-yellow-aluminium-insitu-walnut-v5.jpg', caption: 'MIIM-I · Signal Yellow · Aluminium', credit: 'Chairs: Charlotte Perriand, Méribel · Lamp: Achille Castiglioni, Arco', alt: 'MIIM-I in signal yellow with aluminium base in a walnut-panelled room' },
-      AC: { src: '/images/miim-i-cobalt-aluminium-insitu-library-v7.jpg', caption: 'MIIM-I · Cobalt Blue · Aluminium', credit: 'Chairs: Bruno Rey, Rey Chair', alt: 'MIIM-I in cobalt with aluminium base in a library with a glass-block wall' },
+      AC: { src: '/images/miim-i-cobalt-aluminium-insitu-library-v7.jpg', caption: 'MIIM-I · Cobalt Blue · Aluminium', credit: 'Chairs: Bruno Rey, Rey Chair', alt: 'MIIM-I in cobalt with aluminium base in a library with a glass-block wall', position: '50% 100%' },
       AP: { src: '/images/miim-i-plum-aluminium-insitu-paris-v7.jpg', caption: 'MIIM-I · Plum · Aluminium', credit: 'Chairs: Marcel Breuer, Cesca · Lamp: Achille Castiglioni, Arco', alt: 'MIIM-I in plum with aluminium base in a Parisian apartment with Cesca chairs and an Arco lamp' },
       AS: { src: '/images/miim-i-stone-aluminium-insitu-canal-v5.jpg', caption: 'MIIM-I · Stone · Aluminium', credit: 'Chairs: Hans J. Wegner, CH24 · Lamp: Poul Henningsen, PH5', alt: 'MIIM-I in stone with aluminium base in an Amsterdam canal house' },
       BY: { src: '/images/miim-i-yellow-brass-insitu-birch-mvs-v5.jpg', caption: 'MIIM-I · Signal Yellow · Brushed Brass', credit: 'Chairs: Muller Van Severen, Alu Chair · Lamp: Alvar Aalto, Golden Bell', alt: 'MIIM-I in signal yellow with brass base and aluminium chairs before a birch forest' },
