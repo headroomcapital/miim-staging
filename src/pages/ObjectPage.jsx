@@ -20,6 +20,20 @@ const SpecRow = ({ label, value }) => (
   </div>
 )
 
+function InSituImage({ img, sizes }) {
+  return (
+    <ResponsiveImage
+      key={img.src}
+      src={img.src}
+      widths={[640, 1280, 1920, 2880]}
+      sizes={sizes}
+      alt={img.alt}
+      style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', objectPosition: img.position ?? '50% 50%', display: 'block' }}
+      loading="lazy"
+    />
+  )
+}
+
 export default function ObjectPage() {
   const { id } = useParams()
   const object = objects.find(o => o.id === id)
@@ -332,8 +346,10 @@ export default function ObjectPage() {
         </section>
       )}
 
-      {/* ── In situ ───────────────────────────────────── */}
-      {inSitu && (
+      {/* ── In situ ─────────────────────────────────────
+           One photo: caption left, photo right of the 50% line.
+           Two photos (a version with an `extra`): side by side, each with its caption beneath, like the details. */}
+      {inSitu && !inSitu.extra && (
         <motion.section
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -351,15 +367,27 @@ export default function ObjectPage() {
             <span className="label">In situ — {inSitu.caption}</span>
             <span className="label" style={{ opacity: 0.6 }}>{inSitu.credit}</span>
           </div>
-          <ResponsiveImage
-            key={inSitu.src}
-            src={inSitu.src}
-            widths={[640, 1280, 1920, 2880]}
-            sizes="(max-width: 900px) 100vw, 50vw"
-            alt={inSitu.alt}
-            style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', objectPosition: inSitu.position ?? '50% 50%', display: 'block' }}
-            loading="lazy"
-          />
+          <InSituImage img={inSitu} sizes="(max-width: 900px) 100vw, 50vw" />
+        </motion.section>
+      )}
+      {inSitu?.extra && (
+        <motion.section
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="object-insitu-pair"
+          style={{ borderTop: 'var(--rule)' }}
+        >
+          {[inSitu, inSitu.extra].map(img => (
+            <div key={img.src} style={{ backgroundColor: 'var(--white)' }}>
+              <InSituImage img={img} sizes="(max-width: 700px) 100vw, 50vw" />
+              <div style={{ padding: '10px 14px', borderTop: 'var(--rule)', display: 'flex', flexDirection: 'column', gap: 6 }}>
+                <span className="label">In situ — {img.caption}</span>
+                <span className="label" style={{ opacity: 0.6 }}>{img.credit}</span>
+              </div>
+            </div>
+          ))}
         </motion.section>
       )}
 

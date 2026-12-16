@@ -49,7 +49,7 @@ const objects = [
     heroWidths: [1280, 1920, 2880, 3840, 4800, 6336],
     thumbnail: '/images/miim-i-yellow-aluminium-v3.jpg',
     // One in-situ photo per version, keyed by code (base A/B + colour Y/S/C/P). Missing codes fall back
-    // to the same colour on the other base, then to inSitu. All 8 made (v7 = reprompted, Dec 2026)
+    // to the same colour on the other base, then to inSitu. An entry may carry `extra`: a second photo shown beside it. All 8 made (v7 = reprompted, Dec 2026)
     inSituByCode: {
       AY: { src: '/images/miim-i-yellow-aluminium-insitu-walnut-v5.jpg', caption: 'MIIM-I · Signal Yellow · Aluminium', credit: 'Chairs: Charlotte Perriand, Méribel · Lamp: Achille Castiglioni, Arco', alt: 'MIIM-I in signal yellow with aluminium base in a walnut-panelled room' },
       AC: { src: '/images/miim-i-cobalt-aluminium-insitu-library-v7.jpg', caption: 'MIIM-I · Cobalt Blue · Aluminium', credit: 'Chairs: Bruno Rey, Rey Chair', alt: 'MIIM-I in cobalt with aluminium base in a library with a glass-block wall', position: '50% 100%' },
@@ -57,7 +57,8 @@ const objects = [
       AS: { src: '/images/miim-i-stone-aluminium-insitu-canal-v5.jpg', caption: 'MIIM-I · Stone · Aluminium', credit: 'Chairs: Hans J. Wegner, CH24 · Lamp: Poul Henningsen, PH5', alt: 'MIIM-I in stone with aluminium base in an Amsterdam canal house' },
       BY: { src: '/images/miim-i-yellow-brass-insitu-birch-mvs-v5.jpg', caption: 'MIIM-I · Signal Yellow · Brushed Brass', credit: 'Chairs: Muller Van Severen, Alu Chair · Lamp: Alvar Aalto, Golden Bell', alt: 'MIIM-I in signal yellow with brass base and aluminium chairs before a birch forest' },
       BS: { src: '/images/miim-i-stone-brass-insitu-canal-v7.jpg', caption: 'MIIM-I · Stone · Brushed Brass', credit: 'Chairs: Hans J. Wegner, CH24 · Lamp: Poul Henningsen, PH5', alt: 'MIIM-I in stone with brass base in an Amsterdam canal house' },
-      BC: { src: '/images/miim-i-cobalt-brass-insitu-farmhouse-v5.jpg', caption: 'MIIM-I · Cobalt Blue · Brushed Brass', credit: 'Chairs: Pierre Jeanneret, Office Cane · Lamp: Isamu Noguchi, Akari', alt: 'MIIM-I in cobalt with brass base in a brick-and-limewash farmhouse with a limestone floor' },
+      BC: { src: '/images/miim-i-cobalt-brass-insitu-farmhouse-v5.jpg', caption: 'MIIM-I · Cobalt Blue · Brushed Brass', credit: 'Chairs: Pierre Jeanneret, Office Cane · Lamp: Isamu Noguchi, Akari', alt: 'MIIM-I in cobalt with brass base in a brick-and-limewash farmhouse with a limestone floor',
+        extra: { src: '/images/miim-i-cobalt-brass-library-v7.jpg', caption: 'MIIM-I · Cobalt Blue · Brushed Brass', credit: 'Chairs: Bruno Rey, Rey Chair', alt: 'MIIM-I in cobalt with brass base in a library with a glass-block wall', position: '50% 100%' } },
       BP: { src: '/images/miim-i-plum-brass-insitu-terracotta-v5.jpg', caption: 'MIIM-I · Plum · Brushed Brass', credit: 'Chairs: Pierre Jeanneret, Chandigarh · Lamp: Isamu Noguchi, Akari', alt: 'MIIM-I in plum with brass base in a whitewashed room with terracotta floor' },
     },
     inSitu: {

@@ -170,6 +170,15 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   .object-insitu > div { order: 2; border-top: var(--rule); }
 }
 
+/* In situ, two photos: side by side on the 50% line, 1px rule drawn by the gap */
+.object-insitu-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1px;
+  background: var(--border);
+}
+@media (max-width: 700px) { .object-insitu-pair { grid-template-columns: 1fr; } }
+
 /* Colour variants: one row of four, 1px rules drawn by the gap so every image is the same size */
 .variant-strip {
   display: grid;
