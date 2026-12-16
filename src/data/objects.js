@@ -49,7 +49,7 @@ const objects = [
     heroWidths: [1280, 1920, 2880, 3840, 4800, 6336],
     thumbnail: '/images/miim-i-yellow-aluminium-v3.jpg',
     // One in-situ photo per version, keyed by code (base A/B + colour Y/S/C/P). Missing codes fall back
-    // to the same colour on the other base, then to inSitu. Dec 2026: AC, AP, BS still to be made (by reprompting)
+    // to the same colour on the other base, then to inSitu. All 8 made (v7 = reprompted, Dec 2026)
     inSituByCode: {
       AY: { src: '/images/miim-i-yellow-aluminium-insitu-walnut-v5.jpg', caption: 'MIIM-I · Signal Yellow · Aluminium', credit: 'Chairs: Charlotte Perriand, Méribel · Lamp: Achille Castiglioni, Arco', alt: 'MIIM-I in signal yellow with aluminium base in a walnut-panelled room' },
       AC: { src: '/images/miim-i-cobalt-aluminium-insitu-library-v7.jpg', caption: 'MIIM-I · Cobalt Blue · Aluminium', credit: 'Chairs: Bruno Rey, Rey Chair', alt: 'MIIM-I in cobalt with aluminium base in a library with a glass-block wall' },
@@ -121,7 +121,7 @@ const objects = [
     heroWide: 'wide-v8',
     heroWidths: [1280, 1920, 2880, 3840, 4800, 5259],
     thumbnail: '/images/miim-ii-stone-aluminium-v4.jpg',
-    // See MIIM-I. Dec 2026: AY, AS, AP, BS, BC still to be made (by reprompting)
+    // See MIIM-I. All 8 made (v7 = reprompted, Dec 2026)
     inSituByCode: {
       AY: { src: '/images/miim-ii-yellow-aluminium-insitu-cafe-v7.jpg', caption: 'MIIM-II · Signal Yellow · Aluminium', credit: 'Chairs: Børge Mogensen, J39 · Lamp: Poul Henningsen, PH 3/2', alt: 'MIIM-II in signal yellow with aluminium base in a bright Scandinavian café corner' },
       AS: { src: '/images/miim-ii-stone-aluminium-insitu-kitchen-v7.jpg', caption: 'MIIM-II · Stone · Aluminium', credit: 'Chairs: Michael Thonet, No. 14 · Lamp: George Nelson, Bubble', alt: 'MIIM-II in stone with aluminium base in a kitchen corner with terracotta floor' },

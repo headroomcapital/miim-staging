@@ -15,7 +15,7 @@ export default function Footer() {
         >
           info@miim.nu
         </a>
-        <span className="label footer-end">© 2026</span>
+        <span className="label footer-end">© 2027</span>
       </div>
     </footer>
   )
