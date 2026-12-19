@@ -224,14 +224,14 @@ export default function Home() {
       {/* ── In situ gallery ─────────────────────────────── */}
       <section style={{ borderTop: 'var(--rule)' }}>
         <InSituStrip label="In situ" items={[
-          { src: '/images/miim-i-cobalt-brass-insitu-farmhouse-v5.jpg', caption: 'MIIM-I · Cobalt · Brass', credit: 'Jeanneret Office Cane · Noguchi Akari', alt: 'MIIM-I in cobalt with brass base in a brick-and-limewash farmhouse with a limestone floor' },
-          { src: '/images/miim-ii-yellow-brass-insitu-cafe-v5.jpg', caption: 'MIIM-II · Signal Yellow · Brass', credit: 'Mogensen J39 · Louis Poulsen PH 3/2', alt: 'MIIM-II in signal yellow with brass base in a bright Scandinavian café corner' },
+          { src: '/images/miim-i-cobalt-brass-insitu-farmhouse-v5.jpg', caption: 'MIIM-I · Blue · Brass', credit: 'Jeanneret Office Cane · Noguchi Akari', alt: 'MIIM-I in blue with brass base in a brick-and-limewash farmhouse with a limestone floor' },
+          { src: '/images/miim-ii-yellow-brass-insitu-cafe-v5.jpg', caption: 'MIIM-II · Yellow · Brass', credit: 'Mogensen J39 · Louis Poulsen PH 3/2', alt: 'MIIM-II in yellow with brass base in a bright Scandinavian café corner' },
           { src: '/images/miim-i-plum-brass-insitu-terracotta-v5.jpg', caption: 'MIIM-I · Plum · Brass', credit: 'Jeanneret Chandigarh · Noguchi Akari', alt: 'MIIM-I in plum with brass base in a whitewashed room with terracotta floor' },
           { src: '/images/miim-ii-plum-brass-insitu-terrazzo-v5.jpg', caption: 'MIIM-II · Plum · Brass', credit: 'Muller Van Severen Alu Chair · Flos Arco', alt: 'MIIM-II in plum with brass base on a terrazzo floor with powder-blue aluminium chairs' },
-          { src: '/images/miim-i-stone-aluminium-insitu-canal-v5.jpg', caption: 'MIIM-I · Stone · Aluminium', credit: 'Wegner CH24 · Louis Poulsen PH5', alt: 'MIIM-I in stone with aluminium base in an Amsterdam canal house' },
-          { src: '/images/miim-ii-cobalt-aluminium-insitu-birch-v5.jpg', caption: 'MIIM-II · Cobalt · Aluminium', credit: 'Aalto Chair 66 · Artek Golden Bell', alt: 'MIIM-II in cobalt with aluminium base in a bright birch-and-oak room' },
-          { src: '/images/miim-i-yellow-brass-insitu-birch-mvs-v5.jpg', caption: 'MIIM-I · Signal Yellow · Brass', credit: 'Muller Van Severen Alu Chair · Artek Golden Bell', alt: 'MIIM-I in signal yellow with brass base and aluminium chairs before a birch forest' },
-          { src: '/images/miim-i-yellow-aluminium-insitu-walnut-v5.jpg', caption: 'MIIM-I · Signal Yellow · Aluminium', credit: 'Perriand Méribel · Flos Arco', alt: 'MIIM-I in signal yellow with aluminium base in a walnut-panelled room' },
+          { src: '/images/miim-i-stone-aluminium-insitu-canal-v5.jpg', caption: 'MIIM-I · White · Aluminium', credit: 'Wegner CH24 · Louis Poulsen PH5', alt: 'MIIM-I in white with aluminium base in an Amsterdam canal house' },
+          { src: '/images/miim-ii-cobalt-aluminium-insitu-birch-v5.jpg', caption: 'MIIM-II · Blue · Aluminium', credit: 'Aalto Chair 66 · Artek Golden Bell', alt: 'MIIM-II in blue with aluminium base in a bright birch-and-oak room' },
+          { src: '/images/miim-i-yellow-brass-insitu-birch-mvs-v5.jpg', caption: 'MIIM-I · Yellow · Brass', credit: 'Muller Van Severen Alu Chair · Artek Golden Bell', alt: 'MIIM-I in yellow with brass base and aluminium chairs before a birch forest' },
+          { src: '/images/miim-i-yellow-aluminium-insitu-walnut-v5.jpg', caption: 'MIIM-I · Yellow · Aluminium', credit: 'Perriand Méribel · Flos Arco', alt: 'MIIM-I in yellow with aluminium base in a walnut-panelled room' },
         ]} />
       </section>
 

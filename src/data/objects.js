@@ -24,9 +24,9 @@ const objects = [
     description: 'MIIM-I introduces the spatial grammar of the series: a horizontal surface resting on two vertical columns. The proportions were determined through a balance of calculation and intuition, reflecting the studio\'s approach to irrational minimalism.',
     seriesNote: 'Each series is defined by a simple structural relationship: a horizontal surface resting on vertical columns. Dimensions, materials and colour expressions vary across its versions, while the structural logic remains constant. Through these variations, the series explores how proportion shapes spatial presence.',
     colors: [
-      { name: 'Signal Yellow', hex: '#DFE145', key: 'yellow', code: 'Y', ral: '1016' },
-      { name: 'Stone', hex: '#DAD1C3', key: 'stone', code: 'S', ral: '1015' },
-      { name: 'Cobalt Blue', hex: '#25227B', key: 'cobalt', code: 'C', ral: '5002' },
+      { name: 'Yellow', hex: '#DFE145', key: 'yellow', code: 'Y', ral: '1016' },
+      { name: 'White', hex: '#DAD1C3', key: 'stone', code: 'W', ral: '1015' },
+      { name: 'Blue', hex: '#25227B', key: 'cobalt', code: 'B', ral: '5002' },
       { name: 'Plum', hex: '#502D38', key: 'plum', code: 'P', ral: '4007' },
     ],
     images: {
@@ -48,17 +48,17 @@ const objects = [
     heroWide: 'wide-v8',
     heroWidths: [1280, 1920, 2880, 3840, 4800, 6336],
     thumbnail: '/images/miim-i-yellow-aluminium-v3.jpg',
-    // One in-situ photo per version, keyed by code (base A/B + colour Y/S/C/P). Missing codes fall back
+    // One in-situ photo per version, keyed by code (base A/B + colour B/Y/P/W). Missing codes fall back
     // to the same colour on the other base, then to inSitu. An entry may carry `extra`: a second photo shown beside it. All 8 made (v7 = reprompted, Dec 2026)
     inSituByCode: {
-      AY: { src: '/images/miim-i-yellow-aluminium-insitu-walnut-v5.jpg', caption: 'MIIM-I · Signal Yellow · Aluminium', credit: 'Chairs: Charlotte Perriand, Méribel · Lamp: Achille Castiglioni, Arco', alt: 'MIIM-I in signal yellow with aluminium base in a walnut-panelled room' },
-      AC: { src: '/images/miim-i-cobalt-aluminium-insitu-library-v7.jpg', caption: 'MIIM-I · Cobalt Blue · Aluminium', credit: 'Chairs: Bruno Rey, Rey Chair', alt: 'MIIM-I in cobalt with aluminium base in a library with a glass-block wall', position: '50% 100%' },
+      AY: { src: '/images/miim-i-yellow-aluminium-insitu-walnut-v5.jpg', caption: 'MIIM-I · Yellow · Aluminium', credit: 'Chairs: Charlotte Perriand, Méribel · Lamp: Achille Castiglioni, Arco', alt: 'MIIM-I in yellow with aluminium base in a walnut-panelled room' },
+      AB: { src: '/images/miim-i-cobalt-aluminium-insitu-library-v7.jpg', caption: 'MIIM-I · Blue · Aluminium', credit: 'Chairs: Bruno Rey, Rey Chair', alt: 'MIIM-I in blue with aluminium base in a library with a glass-block wall', position: '50% 100%' },
       AP: { src: '/images/miim-i-plum-aluminium-insitu-paris-v7.jpg', caption: 'MIIM-I · Plum · Aluminium', credit: 'Chairs: Marcel Breuer, Cesca · Lamp: Achille Castiglioni, Arco', alt: 'MIIM-I in plum with aluminium base in a Parisian apartment with Cesca chairs and an Arco lamp' },
-      AS: { src: '/images/miim-i-stone-aluminium-insitu-canal-v5.jpg', caption: 'MIIM-I · Stone · Aluminium', credit: 'Chairs: Hans J. Wegner, CH24 · Lamp: Poul Henningsen, PH5', alt: 'MIIM-I in stone with aluminium base in an Amsterdam canal house' },
-      BY: { src: '/images/miim-i-yellow-brass-insitu-birch-mvs-v5.jpg', caption: 'MIIM-I · Signal Yellow · Brushed Brass', credit: 'Chairs: Muller Van Severen, Alu Chair · Lamp: Alvar Aalto, Golden Bell', alt: 'MIIM-I in signal yellow with brass base and aluminium chairs before a birch forest' },
-      BS: { src: '/images/miim-i-stone-brass-insitu-canal-v7.jpg', caption: 'MIIM-I · Stone · Brushed Brass', credit: 'Chairs: Hans J. Wegner, CH24 · Lamp: Poul Henningsen, PH5', alt: 'MIIM-I in stone with brass base in an Amsterdam canal house' },
-      BC: { src: '/images/miim-i-cobalt-brass-insitu-farmhouse-v5.jpg', caption: 'MIIM-I · Cobalt Blue · Brushed Brass', credit: 'Chairs: Pierre Jeanneret, Office Cane · Lamp: Isamu Noguchi, Akari', alt: 'MIIM-I in cobalt with brass base in a brick-and-limewash farmhouse with a limestone floor',
-        extra: { src: '/images/miim-i-cobalt-brass-library-v7.jpg', caption: 'MIIM-I · Cobalt Blue · Brushed Brass', credit: 'Chairs: Bruno Rey, Rey Chair', alt: 'MIIM-I in cobalt with brass base in a library with a glass-block wall', position: '50% 100%' } },
+      AW: { src: '/images/miim-i-stone-aluminium-insitu-canal-v5.jpg', caption: 'MIIM-I · White · Aluminium', credit: 'Chairs: Hans J. Wegner, CH24 · Lamp: Poul Henningsen, PH5', alt: 'MIIM-I in white with aluminium base in an Amsterdam canal house' },
+      BY: { src: '/images/miim-i-yellow-brass-insitu-birch-mvs-v5.jpg', caption: 'MIIM-I · Yellow · Brushed Brass', credit: 'Chairs: Muller Van Severen, Alu Chair · Lamp: Alvar Aalto, Golden Bell', alt: 'MIIM-I in yellow with brass base and aluminium chairs before a birch forest' },
+      BW: { src: '/images/miim-i-stone-brass-insitu-canal-v7.jpg', caption: 'MIIM-I · White · Brushed Brass', credit: 'Chairs: Hans J. Wegner, CH24 · Lamp: Poul Henningsen, PH5', alt: 'MIIM-I in white with brass base in an Amsterdam canal house' },
+      BB: { src: '/images/miim-i-cobalt-brass-insitu-farmhouse-v5.jpg', caption: 'MIIM-I · Blue · Brushed Brass', credit: 'Chairs: Pierre Jeanneret, Office Cane · Lamp: Isamu Noguchi, Akari', alt: 'MIIM-I in blue with brass base in a brick-and-limewash farmhouse with a limestone floor',
+        extra: { src: '/images/miim-i-cobalt-brass-library-v7.jpg', caption: 'MIIM-I · Blue · Brushed Brass', credit: 'Chairs: Bruno Rey, Rey Chair', alt: 'MIIM-I in blue with brass base in a library with a glass-block wall', position: '50% 100%' } },
       BP: { src: '/images/miim-i-plum-brass-insitu-terracotta-v5.jpg', caption: 'MIIM-I · Plum · Brushed Brass', credit: 'Chairs: Pierre Jeanneret, Chandigarh · Lamp: Isamu Noguchi, Akari', alt: 'MIIM-I in plum with brass base in a whitewashed room with terracotta floor' },
     },
     inSitu: {
@@ -98,9 +98,9 @@ const objects = [
     description: 'MIIM-II carries the grammar of the series to its most concentrated form: a square surface resting on one vertical column. With the second support removed, the surface appears to hover, held in place by proportion alone.',
     seriesNote: 'Each series is defined by a simple structural relationship: a horizontal surface resting on vertical columns. Dimensions, materials and colour expressions vary across its versions, while the structural logic remains constant. Through these variations, the series explores how proportion shapes spatial presence.',
     colors: [
-      { name: 'Signal Yellow', hex: '#DFE145', key: 'yellow', code: 'Y', ral: '1016' },
-      { name: 'Stone', hex: '#DAD1C3', key: 'stone', code: 'S', ral: '1015' },
-      { name: 'Cobalt Blue', hex: '#25227B', key: 'cobalt', code: 'C', ral: '5002' },
+      { name: 'Yellow', hex: '#DFE145', key: 'yellow', code: 'Y', ral: '1016' },
+      { name: 'White', hex: '#DAD1C3', key: 'stone', code: 'W', ral: '1015' },
+      { name: 'Blue', hex: '#25227B', key: 'cobalt', code: 'B', ral: '5002' },
       { name: 'Plum', hex: '#502D38', key: 'plum', code: 'P', ral: '4007' },
     ],
     bases: [
@@ -124,13 +124,13 @@ const objects = [
     thumbnail: '/images/miim-ii-stone-aluminium-v4.jpg',
     // See MIIM-I. All 8 made (v7 = reprompted, Dec 2026)
     inSituByCode: {
-      AY: { src: '/images/miim-ii-yellow-aluminium-insitu-cafe-v7.jpg', caption: 'MIIM-II · Signal Yellow · Aluminium', credit: 'Chairs: Børge Mogensen, J39 · Lamp: Poul Henningsen, PH 3/2', alt: 'MIIM-II in signal yellow with aluminium base in a bright Scandinavian café corner' },
-      AS: { src: '/images/miim-ii-stone-aluminium-insitu-kitchen-v7.jpg', caption: 'MIIM-II · Stone · Aluminium', credit: 'Chairs: Michael Thonet, No. 14 · Lamp: George Nelson, Bubble', alt: 'MIIM-II in stone with aluminium base in a kitchen corner with terracotta floor' },
-      BS: { src: '/images/miim-ii-stone-brass-insitu-kitchen-v7.jpg', caption: 'MIIM-II · Stone · Brushed Brass', credit: 'Chairs: Michael Thonet, No. 14 · Lamp: George Nelson, Bubble', alt: 'MIIM-II in stone with brass base in a kitchen corner with terracotta floor' },
-      BY: { src: '/images/miim-ii-yellow-brass-insitu-cafe-v5.jpg', caption: 'MIIM-II · Signal Yellow · Brushed Brass', credit: 'Chairs: Børge Mogensen, J39 · Lamp: Poul Henningsen, PH 3/2', alt: 'MIIM-II in signal yellow with brass base in a bright Scandinavian café corner' },
-      AC: { src: '/images/miim-ii-cobalt-aluminium-insitu-birch-v5.jpg', caption: 'MIIM-II · Cobalt Blue · Aluminium', credit: 'Chairs: Alvar Aalto, Chair 66 · Lamp: Alvar Aalto, Golden Bell', alt: 'MIIM-II in cobalt with aluminium base in a bright birch-and-oak room' },
+      AY: { src: '/images/miim-ii-yellow-aluminium-insitu-cafe-v7.jpg', caption: 'MIIM-II · Yellow · Aluminium', credit: 'Chairs: Børge Mogensen, J39 · Lamp: Poul Henningsen, PH 3/2', alt: 'MIIM-II in yellow with aluminium base in a bright Scandinavian café corner' },
+      AW: { src: '/images/miim-ii-stone-aluminium-insitu-kitchen-v7.jpg', caption: 'MIIM-II · White · Aluminium', credit: 'Chairs: Michael Thonet, No. 14 · Lamp: George Nelson, Bubble', alt: 'MIIM-II in white with aluminium base in a kitchen corner with terracotta floor' },
+      BW: { src: '/images/miim-ii-stone-brass-insitu-kitchen-v7.jpg', caption: 'MIIM-II · White · Brushed Brass', credit: 'Chairs: Michael Thonet, No. 14 · Lamp: George Nelson, Bubble', alt: 'MIIM-II in white with brass base in a kitchen corner with terracotta floor' },
+      BY: { src: '/images/miim-ii-yellow-brass-insitu-cafe-v5.jpg', caption: 'MIIM-II · Yellow · Brushed Brass', credit: 'Chairs: Børge Mogensen, J39 · Lamp: Poul Henningsen, PH 3/2', alt: 'MIIM-II in yellow with brass base in a bright Scandinavian café corner' },
+      AB: { src: '/images/miim-ii-cobalt-aluminium-insitu-birch-v5.jpg', caption: 'MIIM-II · Blue · Aluminium', credit: 'Chairs: Alvar Aalto, Chair 66 · Lamp: Alvar Aalto, Golden Bell', alt: 'MIIM-II in blue with aluminium base in a bright birch-and-oak room' },
       AP: { src: '/images/miim-ii-plum-aluminium-insitu-terrazzo-v7.jpg', caption: 'MIIM-II · Plum · Aluminium', credit: 'Chairs: Muller Van Severen, Alu Chair · Lamp: Achille Castiglioni, Arco', alt: 'MIIM-II in plum with aluminium base on a terrazzo floor with powder-blue aluminium chairs' },
-      BC: { src: '/images/miim-ii-cobalt-brass-insitu-birch-v7.jpg', caption: 'MIIM-II · Cobalt Blue · Brushed Brass', credit: 'Chairs: Alvar Aalto, Chair 66 · Lamp: Alvar Aalto, Golden Bell', alt: 'MIIM-II in cobalt with brass base in a bright birch-and-oak room' },
+      BB: { src: '/images/miim-ii-cobalt-brass-insitu-birch-v7.jpg', caption: 'MIIM-II · Blue · Brushed Brass', credit: 'Chairs: Alvar Aalto, Chair 66 · Lamp: Alvar Aalto, Golden Bell', alt: 'MIIM-II in blue with brass base in a bright birch-and-oak room' },
       BP: { src: '/images/miim-ii-plum-brass-insitu-terrazzo-v5.jpg', caption: 'MIIM-II · Plum · Brushed Brass', credit: 'Chairs: Muller Van Severen, Alu Chair · Lamp: Achille Castiglioni, Arco', alt: 'MIIM-II in plum with brass base on a terrazzo floor with powder-blue aluminium chairs' },
     },
     inSitu: {
