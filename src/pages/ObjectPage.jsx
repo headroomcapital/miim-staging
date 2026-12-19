@@ -68,7 +68,7 @@ export default function ObjectPage() {
   const heroImage = object.images[imageKey] ?? object.images[activeKey] ?? object.images.hero
   const activeColorObj = object.colors.find(c => c.key === activeKey)
   // Carried into the inquiry so the studio sees exactly which version was selected
-  // Version code, e.g. AY = aluminium + yellow, BR = brass + plum red
+  // Version code, e.g. AY = aluminium + yellow, BP = brass + plum
   const baseCode = b => bases.find(x => x.key === b)?.code ?? b[0].toUpperCase()
   const code = `${baseCode(activeBase)}${activeColorObj?.code ?? ''}`
   const otherBase = bases.find(b => b.key !== activeBase)?.key
@@ -230,7 +230,7 @@ export default function ObjectPage() {
                         border: `${isActive ? 2 : 1}px solid ${isActive ? 'var(--black)' : 'var(--border)'}`,
                         display: 'block',
                       }} />
-                      <span className="label" style={{ fontSize: 10 }}>{color.name}</span>
+                      <span className="label" style={{ fontSize: 10 }}>{color.short}</span>
                     </button>
                   )
                 })}
@@ -484,7 +484,7 @@ export default function ObjectPage() {
               loading="lazy"
             />
             <div style={{ padding: '10px 14px', borderTop: 'var(--rule)' }}>
-              <span className="label">{color.name}</span>
+              <span className="label">{color.short}</span>
             </div>
           </motion.div>
         ))}

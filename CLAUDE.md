@@ -5,7 +5,7 @@ MIIM is the furniture brand of Studio Mellegers van Dam, Amsterdam.
 
 ## Product
 MIIM-I is a dining table: a surface on two 400 mm columns. Say "column", not drum or leg.
-Tops: Cobalt Blue, Sulphur Yellow, Plum Red, Stone White (codes B, Y, R, W, from the colour word; image file names still say cobalt, yellow, plum, stone). Columns: brushed aluminium or brushed brass. No steel.
+Tops: Blue, Yellow, Plum, White (codes B, Y, P, W). Full names in descriptions: Cobalt Blue, Sulphur Yellow, Plum Red, Stone White. Image file names still say cobalt, yellow, plum, stone. Columns: brushed aluminium or brushed brass. No steel.
 The site also shows MIIM-II, a square table on one column.
 
 ## Build
