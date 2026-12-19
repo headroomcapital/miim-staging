@@ -68,7 +68,7 @@ export default function ObjectPage() {
   const heroImage = object.images[imageKey] ?? object.images[activeKey] ?? object.images.hero
   const activeColorObj = object.colors.find(c => c.key === activeKey)
   // Carried into the inquiry so the studio sees exactly which version was selected
-  // Version code, e.g. AY = aluminium + yellow, BP = brass + plum
+  // Version code, e.g. AY = aluminium + yellow, BR = brass + plum red
   const baseCode = b => bases.find(x => x.key === b)?.code ?? b[0].toUpperCase()
   const code = `${baseCode(activeBase)}${activeColorObj?.code ?? ''}`
   const otherBase = bases.find(b => b.key !== activeBase)?.key
