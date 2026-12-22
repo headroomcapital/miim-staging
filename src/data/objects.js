@@ -49,13 +49,14 @@ const objects = [
     heroWidths: [1280, 1920, 2880, 3840, 4800, 6336],
     thumbnail: '/images/miim-i-yellow-aluminium-v3.jpg',
     // One in-situ photo per version, keyed by code (base A/B + colour B/Y/P/W, first letter of `short`). Missing codes fall back
-    // to the same colour on the other base, then to inSitu. An entry may carry `extra`: a second photo shown beside it. 7 of 8 made (v7 = reprompted, Dec 2026); AB borrows BB's farmhouse until it has its own. The library photo is for the Studio page only.
+    // to the same colour on the other base, then to inSitu. An entry may carry `extra`: a second photo shown beside it. All 8 made (v7/v8 = reprompted, Dec 2026). The library photo is for the Studio page only.
     inSituByCode: {
       AY: { src: '/images/miim-i-yellow-aluminium-insitu-walnut-v5.jpg', caption: 'MIIM-I · Sulphur Yellow · Aluminium', credit: 'Chairs: Charlotte Perriand, Méribel · Lamp: Achille Castiglioni, Arco', alt: 'MIIM-I in sulphur yellow with aluminium base in a walnut-panelled room' },
       AP: { src: '/images/miim-i-plum-aluminium-insitu-paris-v7.jpg', caption: 'MIIM-I · Plum Red · Aluminium', credit: 'Chairs: Marcel Breuer, Cesca · Lamp: Achille Castiglioni, Arco', alt: 'MIIM-I in plum red with aluminium base in a Parisian apartment with Cesca chairs and an Arco lamp' },
       AW: { src: '/images/miim-i-stone-aluminium-insitu-canal-v5.jpg', caption: 'MIIM-I · Stone White · Aluminium', credit: 'Chairs: Hans J. Wegner, CH24 · Lamp: Poul Henningsen, PH5', alt: 'MIIM-I in stone white with aluminium base in an Amsterdam canal house' },
       BY: { src: '/images/miim-i-yellow-brass-insitu-birch-mvs-v5.jpg', caption: 'MIIM-I · Sulphur Yellow · Brushed Brass', credit: 'Chairs: Muller Van Severen, Alu Chair · Lamp: Alvar Aalto, Golden Bell', alt: 'MIIM-I in sulphur yellow with brass base and aluminium chairs before a birch forest' },
       BW: { src: '/images/miim-i-stone-brass-insitu-canal-v7.jpg', caption: 'MIIM-I · Stone White · Brushed Brass', credit: 'Chairs: Hans J. Wegner, CH24 · Lamp: Poul Henningsen, PH5', alt: 'MIIM-I in stone white with brass base in an Amsterdam canal house' },
+      AB: { src: '/images/miim-i-cobalt-aluminium-insitu-farmhouse-v8.jpg', caption: 'MIIM-I · Cobalt Blue · Aluminium', credit: 'Chairs: Pierre Jeanneret, Office Cane · Lamp: Isamu Noguchi, Akari', alt: 'MIIM-I in cobalt blue with aluminium base in a brick-and-limewash farmhouse with a limestone floor' },
       BB: { src: '/images/miim-i-cobalt-brass-insitu-farmhouse-v5.jpg', caption: 'MIIM-I · Cobalt Blue · Brushed Brass', credit: 'Chairs: Pierre Jeanneret, Office Cane · Lamp: Isamu Noguchi, Akari', alt: 'MIIM-I in cobalt blue with brass base in a brick-and-limewash farmhouse with a limestone floor' },
       BP: { src: '/images/miim-i-plum-brass-insitu-terracotta-v5.jpg', caption: 'MIIM-I · Plum Red · Brushed Brass', credit: 'Chairs: Pierre Jeanneret, Chandigarh · Lamp: Isamu Noguchi, Akari', alt: 'MIIM-I in plum red with brass base in a whitewashed room with terracotta floor' },
     },
